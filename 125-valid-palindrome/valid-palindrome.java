@@ -5,7 +5,6 @@ class Solution {
 
         while (left < right) {
 
-            // skip non-alphanumeric from left
             while (left < right && !Character.isLetterOrDigit(s.charAt(left))) {
                 left++;
             }
