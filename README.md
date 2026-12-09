@@ -151,6 +151,7 @@ JAVA
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/stuti2193/DSA/tree/master/0100-same-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/stuti2193/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0322-coin-change](https://github.com/stuti2193/DSA/tree/master/0322-coin-change) |
 ## Knapsack Problem
 |  |
@@ -254,11 +255,13 @@ JAVA
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/stuti2193/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/stuti2193/DSA/tree/master/0100-same-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/stuti2193/DSA/tree/master/0199-binary-tree-right-side-view) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/stuti2193/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/stuti2193/DSA/tree/master/0100-same-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/stuti2193/DSA/tree/master/0199-binary-tree-right-side-view) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -268,6 +271,7 @@ JAVA
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/stuti2193/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/stuti2193/DSA/tree/master/0100-same-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/stuti2193/DSA/tree/master/0199-binary-tree-right-side-view) |
 ## Monotonic Stack
 |  |
 | ------- |
