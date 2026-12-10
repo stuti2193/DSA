@@ -231,6 +231,7 @@ JAVA
 | ------- |
 | [0020-valid-parentheses](https://github.com/stuti2193/DSA/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/stuti2193/DSA/tree/master/0042-trapping-rain-water) |
+| [0094-binary-tree-inorder-traversal](https://github.com/stuti2193/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -255,12 +256,14 @@ JAVA
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/stuti2193/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/stuti2193/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/stuti2193/DSA/tree/master/0100-same-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/stuti2193/DSA/tree/master/0199-binary-tree-right-side-view) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/stuti2193/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/stuti2193/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/stuti2193/DSA/tree/master/0100-same-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/stuti2193/DSA/tree/master/0199-binary-tree-right-side-view) |
@@ -271,6 +274,7 @@ JAVA
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/stuti2193/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/stuti2193/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/stuti2193/DSA/tree/master/0100-same-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/stuti2193/DSA/tree/master/0199-binary-tree-right-side-view) |
