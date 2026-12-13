@@ -111,6 +111,7 @@ JAVA
 ## Simulation
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/stuti2193/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/stuti2193/DSA/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/stuti2193/DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/stuti2193/DSA/tree/master/0415-add-strings) |
@@ -139,6 +140,7 @@ JAVA
 | [0048-rotate-image](https://github.com/stuti2193/DSA/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/stuti2193/DSA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/stuti2193/DSA/tree/master/0053-maximum-subarray) |
+| [0059-spiral-matrix-ii](https://github.com/stuti2193/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0088-merge-sorted-array](https://github.com/stuti2193/DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/stuti2193/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/stuti2193/DSA/tree/master/0128-longest-consecutive-sequence) |
@@ -247,6 +249,7 @@ JAVA
 | ------- |
 | [0037-sudoku-solver](https://github.com/stuti2193/DSA/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/stuti2193/DSA/tree/master/0048-rotate-image) |
+| [0059-spiral-matrix-ii](https://github.com/stuti2193/DSA/tree/master/0059-spiral-matrix-ii) |
 ## Algorithm X
 |  |
 | ------- |
