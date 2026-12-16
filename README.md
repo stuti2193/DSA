@@ -33,6 +33,7 @@ JAVA
 | [0058-length-of-last-word](https://github.com/stuti2193/DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/stuti2193/DSA/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/stuti2193/DSA/tree/master/0072-edit-distance) |
+| [0179-largest-number](https://github.com/stuti2193/DSA/tree/master/0179-largest-number) |
 | [0344-reverse-string](https://github.com/stuti2193/DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/stuti2193/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/stuti2193/DSA/tree/master/0383-ransom-note) |
@@ -83,6 +84,7 @@ JAVA
 | ------- |
 | [0015-3sum](https://github.com/stuti2193/DSA/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/stuti2193/DSA/tree/master/0088-merge-sorted-array) |
+| [0179-largest-number](https://github.com/stuti2193/DSA/tree/master/0179-largest-number) |
 | [0389-find-the-difference](https://github.com/stuti2193/DSA/tree/master/0389-find-the-difference) |
 ## Dynamic Programming
 |  |
@@ -119,6 +121,7 @@ JAVA
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/stuti2193/DSA/tree/master/0011-container-with-most-water) |
+| [0179-largest-number](https://github.com/stuti2193/DSA/tree/master/0179-largest-number) |
 | [0409-longest-palindrome](https://github.com/stuti2193/DSA/tree/master/0409-longest-palindrome) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/stuti2193/DSA/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
 ## Array
@@ -144,6 +147,7 @@ JAVA
 | [0088-merge-sorted-array](https://github.com/stuti2193/DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/stuti2193/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/stuti2193/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0179-largest-number](https://github.com/stuti2193/DSA/tree/master/0179-largest-number) |
 | [0198-house-robber](https://github.com/stuti2193/DSA/tree/master/0198-house-robber) |
 | [0283-move-zeroes](https://github.com/stuti2193/DSA/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/stuti2193/DSA/tree/master/0300-longest-increasing-subsequence) |
