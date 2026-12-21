@@ -15,6 +15,7 @@ JAVA
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/stuti2193/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/stuti2193/DSA/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/stuti2193/DSA/tree/master/0088-merge-sorted-array) |
+| [0151-reverse-words-in-a-string](https://github.com/stuti2193/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/stuti2193/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0283-move-zeroes](https://github.com/stuti2193/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/stuti2193/DSA/tree/master/0344-reverse-string) |
@@ -33,6 +34,7 @@ JAVA
 | [0058-length-of-last-word](https://github.com/stuti2193/DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/stuti2193/DSA/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/stuti2193/DSA/tree/master/0072-edit-distance) |
+| [0151-reverse-words-in-a-string](https://github.com/stuti2193/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0179-largest-number](https://github.com/stuti2193/DSA/tree/master/0179-largest-number) |
 | [0344-reverse-string](https://github.com/stuti2193/DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/stuti2193/DSA/tree/master/0345-reverse-vowels-of-a-string) |
