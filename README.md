@@ -250,6 +250,7 @@ JAVA
 | [0042-trapping-rain-water](https://github.com/stuti2193/DSA/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/stuti2193/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/stuti2193/DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0155-min-stack](https://github.com/stuti2193/DSA/tree/master/0155-min-stack) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -322,4 +323,8 @@ JAVA
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/stuti2193/DSA/tree/master/0142-linked-list-cycle-ii) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/stuti2193/DSA/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
