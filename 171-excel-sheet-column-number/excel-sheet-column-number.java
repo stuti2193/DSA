@@ -6,7 +6,6 @@ class Solution {
             int value = columnTitle.charAt(i) - 'A' + 1;
             result = result * 26 + value;
         }
-
         return result;  
     }
 }
