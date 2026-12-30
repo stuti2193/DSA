@@ -38,6 +38,7 @@ JAVA
 | [0072-edit-distance](https://github.com/stuti2193/DSA/tree/master/0072-edit-distance) |
 | [0151-reverse-words-in-a-string](https://github.com/stuti2193/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/stuti2193/DSA/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/stuti2193/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/stuti2193/DSA/tree/master/0179-largest-number) |
 | [0344-reverse-string](https://github.com/stuti2193/DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/stuti2193/DSA/tree/master/0345-reverse-vowels-of-a-string) |
@@ -114,6 +115,7 @@ JAVA
 | [0048-rotate-image](https://github.com/stuti2193/DSA/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/stuti2193/DSA/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/stuti2193/DSA/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/stuti2193/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/stuti2193/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/stuti2193/DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/stuti2193/DSA/tree/master/0415-add-strings) |
